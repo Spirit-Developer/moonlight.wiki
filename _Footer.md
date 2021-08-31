@@ -5,3 +5,12 @@ Diante a isso, buscamos ajudar essas pessoas e jogos a recuperar seus jogadores!
 
 Resumidamente, _Moonlight_ é uma plataforma que tem como objetivo juntar pessoas que buscam jogar a mesma coisa. Ela terá seu mecanismo de juntar jogadores com o mesmo nível de jogabilidade para uma melhor experiência de entretenimento.
 
+## Etapas necessárias
+É necessário estar ciente de o que é importante para os jogadores e o que tipo de jogadores eles desejam achar, além de quais informações de cada jogo são essenciais para balancear a partida.
+
+## Recursos
+A equipe é composta de três funcionários com conhecimentos
+
+## Critérios de qualidades
+
+## Riscos
