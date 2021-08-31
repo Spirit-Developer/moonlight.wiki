@@ -13,5 +13,7 @@ Resumidamente, _Moonlight_ é uma plataforma que tem como objetivo juntar pessoa
 A equipe é composta de três funcionários com conhecimento na computação.
 
 ## Critérios de qualidades
+Para o nosso software alcançar seu objetivo, é necessário ter um mecanismo mais atrativo do que os dos próprios jogos, garantindo um processo mais ágil e agradável. Além de um design bonito para agradar os olhos dos usuários.
 
 ## Riscos
+O jogo em questão pode já possuir um bom mecanismo de encontro de jogadores que podem ser preferíveis do que o Moonlight. Entretanto, o aplicativo suportará vários jogos, sendo sempre uma possibilidade para os jogadores.
