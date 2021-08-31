@@ -10,7 +10,7 @@ Resumidamente, _Moonlight_ é uma plataforma que tem como objetivo juntar pessoa
 É necessário estar ciente de o que é importante para os jogadores e o que tipo de jogadores eles desejam achar, além de quais informações de cada jogo são essenciais para balancear a partida.
 
 ## Recursos
-A equipe é composta de três funcionários com conhecimentos
+A equipe é composta de três funcionários com conhecimento na computação.
 
 ## Critérios de qualidades
 
