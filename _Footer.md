@@ -1,3 +1,4 @@
+## Resumo
 Nós da _Moonlight_ desejamos ajudar o público _gamer_ que muitas vezes não possui uma companhia para suas jogatinas!
 Percebemos que muitos jogadores sentem falta de pessoas para jogar um certo jogo, o que acaba desanimando o seu entretenimento ou até mesmo levando ele a desistir de jogar o jogo. A falta de jogadores é algo muito comum, ainda mais hoje me dia que em que os jogos acabam ficando facilmente ultrapassados com a quantidade de jogos que são lançados rapidamente.
 Percebemos a oportunidade de ajudar tanto esses jogadores que não possuem muitos amigos, como os jogadores que desejam jogar jogos que são considerados "mortos" pela falta de jogadores.
