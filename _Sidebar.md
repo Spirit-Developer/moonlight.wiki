@@ -1,1 +1,0 @@
-https://github.com/Spirit-Developer/moonlight/wiki#etapas-necess%C3%A1rias
