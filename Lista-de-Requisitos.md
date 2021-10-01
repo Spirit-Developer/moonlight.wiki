@@ -1,5 +1,5 @@
 # Lista de Requisitos
-## Requisitos não Funcionais
+## Requisitos Funcionais
 | Número do requisito | Descrição | Dependências | Esforço | Relevância | Risco |
 | ------------------- | --------- | ------------ | ------- | ---------- | ----- |
 | 1 | Cadastrar um usuário com email e senha ou utilizando Single Sign On para puxar dados | Nenhum | Médio | Alta | Alto |
@@ -11,7 +11,7 @@
 | 7 | Amigos adicionados | 4, 5 | Baixo | Médio | Alto |
 | 8 | Integração ao Discord, para criar sala para jogarem juntos | 4, 5 | Baixo | Médio | Alto |
 
-## Requisitos Funcionais
+## Requisitos não Funcionais
 | Número do requisito | Descrição | Dependências | Esforço | Relevância | Risco |
 | ------------------- | --------- | ------------ | ------- | ---------- | ----- |
 | 1 | Os players tem de se juntar de acordo com os jogos que eles gostam e não pode demorar muito para encontrar outros jogadores  | Nenhum | Baixo | Baixo | Baixo |
