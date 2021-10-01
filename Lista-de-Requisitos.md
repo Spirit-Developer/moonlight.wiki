@@ -1,5 +1,5 @@
 # Lista de Requisitos
-## Requisitos Funcionais
+## Requisitos não Funcionais
 | Número do requisito | Descrição | Dependências | Esforço | Relevância | Risco |
 | ------------------- | --------- | ------------ | ------- | ---------- | ----- |
 | 1 | Cadastrar um usuário com email e senha ou utilizando Single Sign On para puxar dados | Nenhum | Médio | Alta | Alto |
