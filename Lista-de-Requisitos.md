@@ -7,8 +7,8 @@
 | 3 | Criar Perfil | 0 | Médio | Alta | Alto |
 | 4 | Vincular conta ao Discord | 0 | Alto | Alto | Alto |
 | 5 | Trocar de senha | 0 | Alto | Alta | Alto |
-| 6 | Procurar times online para jogar (Criação de partida automática) | 0 | Alto | Alta | Alto |
-| 7 | Criar time (Criação manual) | 0 | Baixo | Alto | Baixo |
+| 6 | Procurar times online para jogar (Criação de time automática) | 0 | Alto | Alta | Alto |
+| 7 | Criar time (Criação de time manual) | 0 | Baixo | Alto | Baixo |
 | 8 | Configurar time (privado/público, jogo, etc) | 0 | Médio | Alto | Baixo |
 | 9 | Preencher time (Procurar usuários que estejam procurando time) | 1 | Baixo | Alto | Baixo |
 | 10 | Adicionar usuário ao time | 0 | Baixo | Alto | Baixo |
