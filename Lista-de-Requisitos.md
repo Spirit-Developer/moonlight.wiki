@@ -31,16 +31,16 @@
 ## Requisitos não Funcionais
 | Número do requisito | Descrição | Dependências | Esforço | Relevância | Risco |
 | ------------------- | --------- | ------------ | ------- | ---------- | ----- |
-| 3 | A segurança do sistema é respeitar a privacidade dos dados, além de seguir a risca as regras do LGPD mantendo os 3 pilares da segurança | Nenhum | Alto | Alto | Alto |
-| 3 | MySQL para o banco de dados | Nenhum | Alto | Alto | Alto |
+| 1 | A segurança do sistema é respeitar a privacidade dos dados, além de seguir a risca as regras do LGPD mantendo os 3 pilares da segurança | Nenhum | Alto | Alto | Alto |
+| 2 | MySQL para o banco de dados | Nenhum | Alto | Alto | Alto |
 | 3 | Será utilizado para o desenvolvimento do software: TypeScript, React e C# | Nenhum | Alto | Alto | Alto |
-| 5 | Usabilidade, deve ser de fácil uso e intuitivo ao usuário | Nenhum | Alto | Alto | Baixo |
-| 1 | Precisa ter um ótimo desempenho, já que ele irá realizar inúmeras vezes pesquisas, pesquisas filtradas, ordenações etc | 0 | Alto | Alto | Alto |
-| 1 | Necessário ter internet para utilizar o software | 0 | Alto | Alto | Alto |
-| 2 | Os players tem de se juntar de acordo com os jogos que eles gostam e não pode demorar muito para encontrar outros jogadores  | Nenhum | Baixo | Baixo | Baixo |
-| 4 | O sistema precisa ficar disponível 24/7 para sempre ter como os usuários poderem procurar pessoas novas para conhecer e jogar | Nenhum | Baixo | Médio | Baixo |
-| 6 | Tempo de falha | Nenhum | Alto | Alto | Alto |
-| 7 | Tempo que demora pra reiniciar após uma falha | 5 | Alto | Alto | Alto |
-| 8 | Porcentual de eventos que causam falhas | 5, 6| Alto | Alto | Alto |
-| 9 | Número de telas de ajuda | Nenhum | Baixo | Médio | Alto |
-| 9 | Deve ser fácil de adaptar e evoluir o software | Nenhum | Alto | Alta | Alto |
+| 4 | Usabilidade, deve ser de fácil uso e intuitivo ao usuário | Nenhum | Alto | Alto | Baixo |
+| 5 | Precisa ter um ótimo desempenho, já que ele irá realizar inúmeras vezes pesquisas, pesquisas filtradas, ordenações etc | 0 | Alto | Alto | Alto |
+| 6 | Necessário ter internet para utilizar o software | 0 | Alto | Alto | Alto |
+| 7 | Os players tem de se juntar de acordo com os jogos que eles gostam e não pode demorar muito para encontrar outros jogadores  | Nenhum | Baixo | Baixo | Baixo |
+| 8 | O sistema precisa ficar disponível 24/7 para sempre ter como os usuários poderem procurar pessoas novas para conhecer e jogar | Nenhum | Baixo | Médio | Baixo |
+| 9 | Tempo de falha | Nenhum | Alto | Alto | Alto |
+| 10 | Tempo que demora pra reiniciar após uma falha | 5 | Alto | Alto | Alto |
+| 11 | Porcentual de eventos que causam falhas | 5, 6| Alto | Alto | Alto |
+| 12 | Número de telas de ajuda | Nenhum | Baixo | Médio | Alto |
+| 13 | Deve ser fácil de adaptar e evoluir o software | Nenhum | Alto | Alta | Alto |
