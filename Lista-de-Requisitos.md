@@ -28,20 +28,6 @@
 | 24 | Ver o que o usuário está jogando no momento | 2 | Baixo | Baixa | Baixo |
 | 25 | Ver Perfil | 1 | Baixo | Baixa | Baixo |
 
-
-
-## Requisitos Funcionais
-| Número do requisito | Descrição | Dependências | Esforço | Relevância | Risco |
-| ------------------- | --------- | ------------ | ------- | ---------- | ----- |
-| 1 | Cadastrar um usuário com email e senha ou utilizando Single Sign On para puxar dados | Nenhum | Médio | Alta | Alto |
-| 2 | O usuário faz login utilizando o formato como foi criado email e senha ou SSO | 1 | Médio | Alta | Alto |
-| 3 | Página Dashboard para ver os jogos em alta, notícias, streams no momento etc  | Nenhum | Alta | Alta | Baixo |
-| 4 | Página de usuário onde irá marcar jogos preferidos, sobre, trocar de senha, trocar de nick etc | Nenhum | Alta | Alta | Alto |
-| 5 | Página de buscar pessoas para jogar um jogo a sua escolha, assim conectando todos para jogar juntos | 4 | Alta | Alta | Alto |
-| 6 | Página específica para suporte dos usuários | 1, 2 | Alta | Alta | Alto |
-| 7 | Amigos adicionados | 4, 5 | Baixo | Médio | Alto |
-| 8 | Integração ao Discord, para criar sala para jogarem juntos | 4, 5 | Baixo | Médio | Alto |
-
 ## Requisitos não Funcionais
 | Número do requisito | Descrição | Dependências | Esforço | Relevância | Risco |
 | ------------------- | --------- | ------------ | ------- | ---------- | ----- |
