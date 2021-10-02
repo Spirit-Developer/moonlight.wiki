@@ -2,6 +2,21 @@
 ## Requisitos Funcionais
 | Número do requisito | Descrição | Dependências | Esforço | Relevância | Risco |
 | ------------------- | --------- | ------------ | ------- | ---------- | ----- |
+| 1 | Ver DashBoard para visualizar informações gerais como jogos em altas, notícias, streams online etc. | 3 | alto | Alta | Alto |
+| 2 | Criar Perfil | 0 | Médio | Alta | Alto |
+| 4 | Vincular conta ao Discord | 0 | Alto | Alto | Alto |
+| 5 | Trocar de senha | 0 | Alto | Alta | Alto |
+| 6 | Trocar de nick | 1 | Baixo | Baixa | Baixo |
+| 7 | Procurar jogo | 1 | Alto | Alta | Baixo |
+| 8 | Adicionar Jogo | 1 | Médio | Média | Baixo |
+| 9 | Definir jogo como favorito | 1 | Baixo | Baixa | Baixo |
+| 10 | Procurar times online para jogar | 1 | Alto | Alta | Alto |
+| 11 | Ver usuários que jogam o jogo | 1 | Baixo | Baixa | Baixo |
+
+
+## Requisitos Funcionais
+| Número do requisito | Descrição | Dependências | Esforço | Relevância | Risco |
+| ------------------- | --------- | ------------ | ------- | ---------- | ----- |
 | 1 | Cadastrar um usuário com email e senha ou utilizando Single Sign On para puxar dados | Nenhum | Médio | Alta | Alto |
 | 2 | O usuário faz login utilizando o formato como foi criado email e senha ou SSO | 1 | Médio | Alta | Alto |
 | 3 | Página Dashboard para ver os jogos em alta, notícias, streams no momento etc  | Nenhum | Alta | Alta | Baixo |
