@@ -7,19 +7,19 @@
 | 3 | Criar Perfil | 0 | Médio | Alta | Alto |
 | 4 | Vincular conta ao Discord | 0 | Alto | Alto | Alto |
 | 5 | Trocar de senha | 0 | Alto | Alta | Alto |
-| 6 | Trocar de nick | 1 | Baixo | Baixa | Baixo |
-| 7 | Procurar jogo | 1 | Alto | Alta | Baixo |
-| 8 | Adicionar Jogo | 1 | Médio | Média | Baixo |
-| 9 | Definir jogo como favorito | 1 | Baixo | Baixa | Baixo |
-| 10 | Procurar times online para jogar (Criação de partida automática) | 0 | Alto | Alta | Alto |
-| 11 | Criar time (Criação manual) | 0 | Baixo | Alto | Baixo |
-| 12 | Configurar time (privado/público, jogo, etc) | 0 | Médio | Alto | Baixo |
-| 13 | Preencher time (Procurar usuários que estejam procurando time) | 1 | Baixo | Alto | Baixo |
-| 14 | Adicionar usuário ao time | 0 | Baixo | Alto | Baixo |
-| 15 | Remover usuário do time | 0 | Baixo | Alto | Baixo |
-| 16 | Direcionar time para a sala de Discord | 0 | Baixo | Alto | Baixo |
-| 17 | Ver times públicos criados | 0 | Médio | Médio | Baixo |
-| 18 | Solicitar para entrar em um time | 1 | Baixo | Médio | Baixo |
+| 6 | Procurar times online para jogar (Criação de partida automática) | 0 | Alto | Alta | Alto |
+| 7 | Criar time (Criação manual) | 0 | Baixo | Alto | Baixo |
+| 8 | Configurar time (privado/público, jogo, etc) | 0 | Médio | Alto | Baixo |
+| 9 | Preencher time (Procurar usuários que estejam procurando time) | 1 | Baixo | Alto | Baixo |
+| 10 | Adicionar usuário ao time | 0 | Baixo | Alto | Baixo |
+| 11 | Remover usuário do time | 0 | Baixo | Alto | Baixo |
+| 12 | Direcionar time para a sala de Discord | 0 | Baixo | Alto | Baixo |
+| 13 | Ver times públicos criados | 0 | Médio | Médio | Baixo |
+| 14 | Solicitar para entrar em um time | 1 | Baixo | Médio | Baixo |
+| 15 | Trocar de nick | 1 | Baixo | Baixa | Baixo |
+| 16 | Procurar jogo | 1 | Alto | Alta | Baixo |
+| 17 | Adicionar Jogo | 1 | Médio | Média | Baixo |
+| 18 | Definir jogo como favorito | 1 | Baixo | Baixa | Baixo |
 | 19 | Ver usuários que jogam o jogo | 2 | Baixo | Baixa | Baixo |
 | 20 | Procurar usuário | 1 | Médio | Alta | Baixo |
 | 21 | Adicionar amigo | 1 | Baixo| Alta | Baixo |
